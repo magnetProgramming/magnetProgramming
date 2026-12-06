@@ -11,8 +11,7 @@ I also enjoy reverse engineering I mainly use IDA Pro.
 
 ## Current Projects
 - 🎵 MusiqHub - Artist-first music platform
-- 🖥️ IPTV/Desktop applications
-- 🎞️ Animated film & visual projects
+- 📖 xoxoengine - Visual Novel game engine.
 - 🩺 IBS tracking app
 
 ## Contact
